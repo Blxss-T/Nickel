@@ -1,0 +1,124 @@
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-beam {
+    position: absolute;
+    width: 2px;
+    height: 200%;
+    background: linear-gradient(transparent, var(--nickel), transparent);
+    opacity: 0.15;
+    animation: beam 8s ease-in-out infinite;
+}
+
+.auth-beam-1 {
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.auth-beam-2 {
+    left: 50%;
+    animation-delay: 2s;
+}
+
+.auth-beam-3 {
+    left: 80%;
+    animation-delay: 4s;
+}
+
+@keyframes beam {
+    0%, 100% { transform: translateY(-50%) rotate(0deg); opacity: 0.1; }
+    50% { transform: translateY(-50%) rotate(5deg); opacity: 0.2; }
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.auth-container {
+    position: relative;
+    z-index: 1;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.auth-logo {
+    font-family: 'Varien', 'Futura', sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    margin: 0 0 0.25rem;
+}
+
+.auth-tagline {
+    text-align: center;
+    color: var(--nickel);
+    font-size: 0.9rem;
+    margin: 0 0 1.5rem;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 0;
+    margin-bottom: 1.5rem;
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 0.5rem;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid var(--nickel);
+    color: var(--nickel);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.auth-tab:hover {
+    color: var(--white);
+}
+
+.auth-tab.active {
+    color: var(--white);
+    border-bottom-color: var(--white);
+}
+
+.auth-form.hidden {
+    display: none;
+}
+
+.captcha-box {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--nickel);
+    border-radius: 8px;
+}
+
+.captcha-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.captcha-input {
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--black);
+    border: 1px solid var(--nickel);
+    color: var(--white);
+    font-family: inherit;
+}
